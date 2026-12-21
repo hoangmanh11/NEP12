@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="NẾP — The Living Culture Archive.">
+    <meta name="theme-color" content="#f1eee6">
+
+    <title>Tài khoản | NẾP</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/shared.css">
+    <link rel="stylesheet" href="../css/pages/account.css">
+</head>
+
+<body data-page="account">
+
+    <!-- =========================================
+         HEADER
+    ========================================== -->
+    <header class="site-header">
+
+        <a class="brand" href="../index.html">
+            NẾP<span>.</span>
+        </a>
+
+        <span class="header-note">
+            THE LIVING CULTURE ARCHIVE / VIỆT NAM
+        </span>
+
+        <div class="header-right">
+
+            <button
+                class="icon-btn"
+                id="themeToggle"
+                aria-label="Đổi giao diện">
+                ◐
+            </button>
+
+            <button
+                class="menu-toggle"
+                aria-expanded="false">
+                MENU
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- =========================================
+         FLOATING NAVIGATION
+    ========================================== -->
+    <nav class="floating-menu" aria-label="Điều hướng">
+
+        <a href="../index.html">
+            <span>00</span> Trang chủ <b>↗</b>
+        </a>
+
+        <a href="explore.html">
+            <span>01</span> Khám phá <b>↗</b>
+        </a>
+
+        <a href="stories.html">
+            <span>02</span> Câu chuyện <b>↗</b>
+        </a>
+
+        <a href="collections.html">
+            <span>03</span> Bộ sưu tập <b>↗</b>
+        </a>
+
+        <a href="atlas.html">
+            <span>04</span> Bản đồ văn hóa <b>↗</b>
+        </a>
+
+        <a href="contribute.html">
+            <span>05</span> Đóng góp <b>↗</b>
+        </a>
+
+        <a href="account.html">
+            <span>06</span> Tài khoản <b>↗</b>
+        </a>
+
+    </nav>
+
+    <div class="menu-backdrop"></div>
+
+
+    <!-- =========================================
+         MAIN CONTENT - ACCOUNT
+    ========================================== -->
+    <main class="account-wrap">
+
+        <!-- ACCOUNT INTRODUCTION -->
+        <section class="account-art">
+
+            <span
+                class="eyebrow"
+                style="color: white;">
+                NẾP / YOUR SPACE
+            </span>
+
+            <div>
+
+                <h1>
+                    MỖI NGƯỜI<br>
+                    MỘT <em style="font-family:var(--serif)">NẾP.</em>
+                </h1>
+
+                <p>
+                    Đăng nhập để lưu lại những câu chuyện yêu thích,
+                    theo dõi đóng góp và tạo nên kho lưu trữ
+                    của riêng bạn.
+                </p>
+
+            </div>
+
+            <span class="mono">
+                A PERSONAL CULTURAL ARCHIVE / 2026
+            </span>
+
+        </section>
+
+
+        <!-- ACCOUNT FORM -->
+        <section class="account-form-area">
+
+            <div class="account-box">
+
+                <span class="eyebrow">
+                    WELCOME TO NẾP
+                </span>
+
+
+                <!-- LOGIN / REGISTER TABS -->
+                <div class="account-tabs">
+
+                    <button
+                        class="active"
+                        data-tab="login">
+                        ĐĂNG NHẬP
+                    </button>
+
+                    <button data-tab="register">
+                        ĐĂNG KÝ
+                    </button>
+
+                </div>
+
+
+                <!-- ACCOUNT FORM -->
+                <form id="accountForm">
+
+                    <h2 id="accountHeading">
+                        TRỞ LẠI.
+                    </h2>
+
+
+                    <!-- DISPLAY NAME -->
+                    <div
+                        class="form-group"
+                        id="nameGroup"
+                        hidden>
+
+                        <label for="accountName">
+                            TÊN HIỂN THỊ
+                        </label>
+
+                        <input
+                            class="field"
+                            id="accountName"
+                            placeholder="Tên của bạn">
+
+                    </div>
+
+
+                    <!-- EMAIL -->
+                    <div class="form-group">
+
+                        <label for="accountEmail">
+                            EMAIL
+                        </label>
+
+                        <input
+                            class="field"
+                            id="accountEmail"
+                            type="email"
+                            required
+                            placeholder="ban@email.com">
+
+                    </div>
+
+
+                    <!-- PASSWORD -->
+                    <div class="form-group">
+
+                        <label for="accountPassword">
+                            MẬT KHẨU
+                        </label>
+
+                        <input
+                            class="field"
+                            id="accountPassword"
+                            type="password"
+                            required
+                            minlength="4"
+                            placeholder="Ít nhất 4 ký tự">
+
+                    </div>
+
+
+                    <!-- FORM MESSAGE -->
+                    <p
+                        class="account-message"
+                        id="accountMessage"
+                        aria-live="polite">
+                    </p>
+
+
+                    <!-- SUBMIT BUTTON -->
+                    <button
+                        class="btn primary"
+                        id="accountSubmit"
+                        type="submit">
+                        ĐĂNG NHẬP ↗
+                    </button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================================
+         FOOTER
+    ========================================== -->
+    <footer class="site-footer">
+
+        <div class="footer-top">
+
+            <a class="footer-brand" href="../index.html">
+                NẾP<span>.</span>
+            </a>
+
+            <p>
+                VĂN HÓA KHÔNG ĐỨNG YÊN.<br>
+                VÀ CHÚNG TA CŨNG VẬY.
+            </p>
+
+            <a class="btn" href="../index.html">
+                VỀ ĐẦU TRANG ↑
+            </a>
+
+        </div>
+
+
+        <!-- FOOTER INFORMATION -->
+        <div class="footer-bottom">
+
+            <span>
+                © 2026 NẾP CULTURE ARCHIVE
+            </span>
+
+            <span>
+                MADE WITH CURIOSITY IN VIỆT NAM
+            </span>
+
+            <span>
+                INDEPENDENT DIGITAL PROJECT
+            </span>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =========================================
+         TOAST NOTIFICATION
+    ========================================== -->
+    <div class="toast" id="toast"></div>
+
+
+    <!-- =========================================
+         JAVASCRIPT
+    ========================================== -->
+    <script src="../js/shared.js"></script>
+    <script src="../data/stories.js"></script>
+    <script src="../js/pages/account.js"></script>
+
+</body>
+</html>

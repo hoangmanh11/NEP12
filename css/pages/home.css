@@ -1,0 +1,350 @@
+/* =========================================================
+   1. HOME HERO - KHU VỰC BANNER TRANG CHỦ
+   ========================================================= */
+
+.home-hero {
+    min-height: 760px;
+    padding-top: 65px;
+
+    display: flex;
+    flex-direction: column;
+
+    position: relative;
+}
+
+
+/* =========================================================
+   2. HOME TOPLINE - DÒNG THÔNG TIN ĐẦU TRANG
+   ========================================================= */
+
+.home-topline {
+    display: flex;
+    justify-content: space-between;
+
+    color: var(--muted);
+
+    padding-bottom: 15px;
+    border-bottom: 1px solid var(--line);
+}
+
+
+/* =========================================================
+   3. HOME TITLE - TIÊU ĐỀ CHÍNH
+   ========================================================= */
+
+.home-title {
+    font-size: clamp(78px, 15vw, 205px);
+    line-height: .77;
+    letter-spacing: -.1em;
+    font-weight: 900;
+
+    margin: 65px 0 35px;
+}
+
+/* Dòng tiêu đề thụt vào */
+
+.home-title .indent {
+    display: block;
+    margin-left: 18%;
+}
+
+/* Phần chữ serif tạo điểm nhấn */
+
+.home-title em {
+    font-family: var(--serif);
+    color: var(--red);
+    font-weight: 600;
+}
+
+
+/* =========================================================
+   4. HOME BOTTOM - KHU VỰC NỘI DUNG CUỐI BANNER
+   ========================================================= */
+
+.home-bottom {
+    display: grid;
+    grid-template-columns: .7fr 1.4fr .2fr;
+
+    gap: 30px;
+    align-items: end;
+
+    margin-top: auto;
+}
+
+
+/* =========================================================
+   5. HOME COPY - ĐOẠN GIỚI THIỆU NGẮN
+   ========================================================= */
+
+.home-copy {
+    max-width: 250px;
+
+    color: var(--muted);
+
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+
+/* =========================================================
+   6. HOME PHOTO - HÌNH ẢNH TRANG CHỦ
+   ========================================================= */
+
+.home-photo {
+    height: 340px;
+    position: relative;
+}
+
+/* Hình ảnh */
+
+.home-photo img {
+    width: 100%;
+    height: 100%;
+}
+
+/* Chú thích hình ảnh */
+
+.home-photo:after {
+    content: "FIG.001 / HỘI AN";
+
+    position: absolute;
+    bottom: 0;
+    left: 0;
+
+    background: #171715b8;
+    color: white;
+
+    padding: 12px;
+
+    font: 9px var(--mono);
+}
+
+
+/* =========================================================
+   7. VERTICAL NOTE - CHÚ THÍCH DỌC
+   ========================================================= */
+
+.vertical-note {
+    writing-mode: vertical-rl;
+
+    font: 9px var(--mono);
+    color: var(--muted);
+}
+
+
+/* =========================================================
+   8. MANIFESTO - TUYÊN NGÔN THƯƠNG HIỆU
+   ========================================================= */
+
+.manifesto {
+    background: var(--paper2);
+    padding: 100px 0;
+}
+
+/* Bố cục nội dung manifesto */
+
+.manifesto-inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    gap: 40px;
+}
+
+/* Tiêu đề manifesto */
+
+.manifesto h2 {
+    font-size: clamp(55px, 10vw, 130px);
+    line-height: .85;
+    letter-spacing: -.09em;
+
+    margin: 15px 0;
+}
+
+/* Phần chữ nhấn mạnh */
+
+.manifesto h2 em {
+    font-family: var(--serif);
+    color: var(--red);
+}
+
+/* Nội dung giới thiệu */
+
+.manifesto-copy {
+    align-self: end;
+
+    max-width: 330px;
+
+    line-height: 2;
+    color: var(--muted);
+}
+
+
+/* =========================================================
+   9. HOME FEATURE - KHU VỰC NỘI DUNG NỔI BẬT
+   ========================================================= */
+
+.home-feature {
+    padding-top: 100px;
+    padding-bottom: 30px;
+}
+
+
+/* =========================================================
+   10. FEATURE HEAD - TIÊU ĐỀ KHU VỰC NỔI BẬT
+   ========================================================= */
+
+.feature-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+
+    margin-bottom: 40px;
+}
+
+/* Tiêu đề */
+
+.feature-head h2 {
+    font-size: clamp(42px, 7vw, 88px);
+    line-height: .9;
+    letter-spacing: -.08em;
+
+    margin: 15px 0;
+}
+
+
+/* =========================================================
+   11. HOME TILES - LƯỚI THẺ NỘI DUNG
+   ========================================================= */
+
+.home-tiles {
+    display: grid;
+    grid-template-columns: 1.1fr .8fr;
+
+    gap: 7%;
+    align-items: start;
+}
+
+/* Tạo bố cục so le cho thẻ thứ hai */
+
+.home-tiles .card:nth-child(2) {
+    margin-top: 130px;
+}
+
+/* Tỷ lệ hình ảnh */
+
+.home-tiles .card-image {
+    aspect-ratio: 4 / 5;
+}
+
+
+/* =========================================================
+   12. HOME CTA - KHU VỰC KÊU GỌI HÀNH ĐỘNG
+   ========================================================= */
+
+.home-cta {
+    margin: 100px 0;
+    padding: 80px 0;
+
+    background: var(--red);
+    color: white;
+
+    text-align: center;
+}
+
+/* Tiêu đề CTA */
+
+.home-cta h2 {
+    font-size: clamp(45px, 9vw, 110px);
+    line-height: .9;
+    letter-spacing: -.08em;
+
+    margin: 0;
+}
+
+/* Nút CTA */
+
+.home-cta .btn {
+    color: white;
+    border-color: white;
+
+    margin-top: 30px;
+}
+
+
+/* =========================================================
+   13. RESPONSIVE - MÀN HÌNH ĐIỆN THOẠI
+   ========================================================= */
+
+@media (max-width: 650px) {
+
+    /* Điều chỉnh khu vực hero */
+
+    .home-hero {
+        min-height: 700px;
+        padding-top: 45px;
+    }
+
+    /* Thu nhỏ tiêu đề */
+
+    .home-title {
+        font-size: 17vw;
+        margin: 65px 0 35px;
+    }
+
+    /* Điều chỉnh bố cục phần dưới hero */
+
+    .home-bottom {
+        grid-template-columns: 1fr 1.2fr;
+        gap: 15px;
+    }
+
+    /* Thu nhỏ hình ảnh */
+
+    .home-photo {
+        height: 240px;
+    }
+
+    /* Ẩn chú thích dọc */
+
+    .vertical-note {
+        display: none;
+    }
+
+    /* Thu gọn khu vực manifesto */
+
+    .manifesto {
+        padding: 65px 0;
+    }
+
+    .manifesto-inner {
+        grid-template-columns: 1fr;
+    }
+
+    .manifesto-copy {
+        margin-left: auto;
+    }
+
+    /* Điều chỉnh lưới nội dung nổi bật */
+
+    .home-tiles {
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+    }
+
+    .home-tiles .card:nth-child(2) {
+        margin-top: 65px;
+    }
+
+    /* Thu gọn khoảng cách phần nội dung nổi bật */
+
+    .home-feature {
+        padding-top: 70px;
+    }
+
+    /* Điều chỉnh khu vực CTA */
+
+    .home-cta {
+        margin: 65px 0;
+        padding: 60px 15px;
+    }
+}

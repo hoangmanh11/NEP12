@@ -1,0 +1,213 @@
+/* =========================================================
+   1. ATLAS INTRO - PHẦN GIỚI THIỆU BẢN ĐỒ
+   ========================================================= */
+
+.atlas-intro {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 30px;
+}
+
+
+/* =========================================================
+   2. ATLAS EXPERIENCE - KHU VỰC TRẢI NGHIỆM BẢN ĐỒ
+   ========================================================= */
+
+.atlas-experience {
+    display: grid;
+    grid-template-columns: 1.1fr .9fr;
+
+    background: var(--paper2);
+
+    margin-top: 45px;
+    min-height: 620px;
+}
+
+
+/* =========================================================
+   3. ATLAS MAP - KHU VỰC HIỂN THỊ BẢN ĐỒ
+   ========================================================= */
+
+.atlas-map {
+    position: relative;
+
+    display: grid;
+    place-items: center;
+
+    overflow: hidden;
+    min-height: 550px;
+}
+
+/* Các vòng tròn trang trí phía sau bản đồ */
+
+.atlas-map:before,
+.atlas-map:after {
+    content: "";
+
+    position: absolute;
+
+    border: 1px solid var(--line);
+    border-radius: 50%;
+
+    width: 70%;
+    aspect-ratio: 1;
+}
+
+/* Vòng tròn bên trong */
+
+.atlas-map:after {
+    width: 48%;
+}
+
+
+/* =========================================================
+   4. MAP SVG - HÌNH DẠNG BẢN ĐỒ
+   ========================================================= */
+
+.map-svg {
+    height: 80%;
+
+    position: relative;
+    z-index: 2;
+}
+
+
+/* =========================================================
+   5. MAP PIN - CÁC ĐIỂM ĐÁNH DẤU TRÊN BẢN ĐỒ
+   ========================================================= */
+
+.map-pin {
+    position: absolute;
+    z-index: 4;
+
+    border: 0;
+    border-radius: 50%;
+
+    width: 36px;
+    height: 36px;
+
+    background: var(--red);
+    color: white;
+
+    font-size: 20px;
+
+    box-shadow: 0 0 0 8px #c63b2e22;
+}
+
+
+/* =========================================================
+   6. VỊ TRÍ CÁC ĐIỂM ĐÁNH DẤU
+   ========================================================= */
+
+/* Khu vực miền Bắc */
+
+.pin-north {
+    top: 22%;
+    left: 57%;
+}
+
+/* Khu vực miền Trung */
+
+.pin-central {
+    top: 48%;
+    left: 49%;
+}
+
+/* Khu vực miền Nam */
+
+.pin-south {
+    bottom: 17%;
+    left: 42%;
+}
+
+
+/* =========================================================
+   7. ATLAS DETAIL - THÔNG TIN KHU VỰC
+   ========================================================= */
+
+.atlas-detail {
+    padding: clamp(25px, 5vw, 65px);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* Tiêu đề khu vực */
+
+.atlas-detail h2 {
+    font-size: clamp(38px, 6vw, 72px);
+    line-height: .9;
+    letter-spacing: -.08em;
+}
+
+
+/* =========================================================
+   8. REGION LIST - DANH SÁCH CÁC VÙNG MIỀN
+   ========================================================= */
+
+.region-list {
+    margin-top: 30px;
+}
+
+/* Nút chọn vùng miền */
+
+.region-list button {
+    display: flex;
+    justify-content: space-between;
+
+    width: 100%;
+    padding: 15px 0;
+
+    border: 0;
+    border-top: 1px solid var(--line);
+
+    background: none;
+    text-align: left;
+
+    font: 10px var(--mono);
+}
+
+/* Vùng miền đang được chọn */
+
+.region-list button.active {
+    color: var(--red);
+}
+
+
+/* =========================================================
+   9. ATLAS NOTE - PHẦN MÔ TẢ
+   ========================================================= */
+
+.atlas-note {
+    font-size: 12px;
+    line-height: 1.9;
+    color: var(--muted);
+}
+
+
+/* =========================================================
+   10. RESPONSIVE - MÀN HÌNH NHỎ
+   ========================================================= */
+
+@media (max-width: 700px) {
+
+    /* Chuyển bố cục bản đồ thành một cột */
+
+    .atlas-experience {
+        grid-template-columns: 1fr;
+    }
+
+    /* Điều chỉnh chiều cao khu vực bản đồ */
+
+    .atlas-map {
+        min-height: 430px;
+    }
+
+    /* Chuyển phần giới thiệu thành bố cục dọc */
+
+    .atlas-intro {
+        display: block;
+    }
+}

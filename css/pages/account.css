@@ -1,0 +1,155 @@
+/* =========================================================
+   1. ACCOUNT WRAPPER - BỐ CỤC TỔNG THỂ
+   ========================================================= */
+
+.account-wrap {
+    min-height: calc(100vh - 78px);
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+
+/* =========================================================
+   2. ACCOUNT ART - KHU VỰC GIỚI THIỆU
+   ========================================================= */
+
+.account-art {
+    background: var(--red);
+    color: white;
+
+    padding: clamp(30px, 6vw, 85px);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    min-height: 650px;
+}
+
+/* Tiêu đề lớn */
+
+.account-art h1 {
+    font-size: clamp(60px, 10vw, 130px);
+    line-height: .82;
+    letter-spacing: -.1em;
+
+    margin: 30px 0;
+}
+
+/* Nội dung giới thiệu */
+
+.account-art p {
+    max-width: 300px;
+
+    line-height: 1.9;
+    font-size: 13px;
+}
+
+
+/* =========================================================
+   3. ACCOUNT FORM AREA - KHU VỰC BIỂU MẪU
+   ========================================================= */
+
+.account-form-area {
+    display: grid;
+    place-items: center;
+
+    padding: 45px var(--pad);
+}
+
+/* Khung đăng nhập và đăng ký */
+
+.account-box {
+    width: min(420px, 100%);
+}
+
+
+/* =========================================================
+   4. ACCOUNT TABS - CHUYỂN ĐỔI ĐĂNG NHẬP / ĐĂNG KÝ
+   ========================================================= */
+
+.account-tabs {
+    display: flex;
+
+    border-bottom: 1px solid var(--line);
+    margin-bottom: 30px;
+}
+
+/* Các nút chuyển tab */
+
+.account-tabs button {
+    flex: 1;
+
+    padding: 14px;
+
+    border: 0;
+    background: none;
+
+    color: var(--muted);
+    font: 10px var(--mono);
+}
+
+/* Tab đang được chọn */
+
+.account-tabs button.active {
+    color: var(--red);
+    border-bottom: 2px solid var(--red);
+}
+
+
+/* =========================================================
+   5. ACCOUNT BOX - NỘI DUNG BIỂU MẪU
+   ========================================================= */
+
+/* Tiêu đề biểu mẫu */
+
+.account-box h2 {
+    font-size: 38px;
+    letter-spacing: -.07em;
+}
+
+/* Khoảng cách giữa các trường nhập liệu */
+
+.account-box .form-group {
+    margin-bottom: 15px;
+}
+
+/* Thông báo lỗi hoặc trạng thái */
+
+.account-message {
+    font-size: 11px;
+    color: var(--red);
+    min-height: 18px;
+}
+
+
+/* =========================================================
+   6. RESPONSIVE - MÀN HÌNH NHỎ
+   ========================================================= */
+
+@media (max-width: 750px) {
+
+    /* Chuyển bố cục hai cột thành một cột */
+
+    .account-wrap {
+        grid-template-columns: 1fr;
+    }
+
+    /* Thu gọn khu vực giới thiệu */
+
+    .account-art {
+        min-height: 300px;
+    }
+
+    .account-art h1 {
+        font-size: 70px;
+    }
+
+    /* Tạo khoảng cách cho biểu mẫu trên điện thoại */
+
+    .account-form-area {
+        padding-top: 55px;
+        padding-bottom: 55px;
+    }
+}

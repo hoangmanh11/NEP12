@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="NẾP — The Living Culture Archive.">
+    <meta name="theme-color" content="#f1eee6">
+
+    <title>Bản đồ văn hóa | NẾP</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/shared.css">
+    <link rel="stylesheet" href="../css/pages/atlas.css">
+</head>
+
+<body data-page="atlas">
+
+    <!-- =========================================
+         HEADER
+    ========================================== -->
+    <header class="site-header">
+
+        <a class="brand" href="../index.html">
+            NẾP<span>.</span>
+        </a>
+
+        <span class="header-note">
+            THE LIVING CULTURE ARCHIVE / VIỆT NAM
+        </span>
+
+        <div class="header-right">
+
+            <!-- Theme Toggle -->
+            <button
+                class="icon-btn"
+                id="themeToggle"
+                aria-label="Đổi giao diện">
+                ◐
+            </button>
+
+            <!-- Menu Toggle -->
+            <button
+                class="menu-toggle"
+                aria-expanded="false">
+                MENU 
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- =========================================
+         FLOATING NAVIGATION
+    ========================================== -->
+    <nav class="floating-menu" aria-label="Điều hướng">
+
+        <a href="../index.html">
+            <span>00</span> Trang chủ <b>↗</b>
+        </a>
+
+        <a href="explore.html">
+            <span>01</span> Khám phá <b>↗</b>
+        </a>
+
+        <a href="stories.html">
+            <span>02</span> Câu chuyện <b>↗</b>
+        </a>
+
+        <a href="collections.html">
+            <span>03</span> Bộ sưu tập <b>↗</b>
+        </a>
+
+        <a href="atlas.html">
+            <span>04</span> Bản đồ văn hóa <b>↗</b>
+        </a>
+
+        <a href="contribute.html">
+            <span>05</span> Đóng góp <b>↗</b>
+        </a>
+
+        <a href="account.html">
+            <span>06</span> Tài khoản <b>↗</b>
+        </a>
+
+    </nav>
+
+    <div class="menu-backdrop"></div>
+
+
+    <!-- =========================================
+         MAIN CONTENT
+    ========================================== -->
+    <main class="container">
+
+
+        <!-- =====================================
+             PAGE INTRODUCTION
+        ====================================== -->
+        <section class="page-intro atlas-intro">
+
+            <div>
+
+                <span class="eyebrow">
+                    04 / CULTURAL ATLAS
+                </span>
+
+                <h1 class="display">
+                    ĐI DỌC<br>
+                    <em>MIỀN KÝ ỨC.</em>
+                </h1>
+
+            </div>
+
+            <p class="lead">
+                Mỗi vùng đất là một lớp văn hóa. Chọn một điểm dừng
+                để khám phá câu chuyện, phong tục và nhịp sống
+                địa phương.
+            </p>
+
+        </section>
+
+
+        <!-- =====================================
+             CULTURAL ATLAS EXPERIENCE
+        ====================================== -->
+        <section class="atlas-experience">
+
+
+            <!-- =================================
+                 MAP AREA
+            ================================== -->
+            <div class="atlas-map">
+
+                <!-- Stylized Vietnam Map -->
+                <svg
+                    class="map-svg"
+                    viewBox="0 0 280 510"
+                    role="img"
+                    aria-label="Đường nét cách điệu bản đồ Việt Nam">
+
+                    <!-- Main Map Shape -->
+                    <path
+                        d="
+                            M170 12
+                            C125 48 112 75 148 105
+                            C181 133 173 160 133 184
+                            C92 210 92 239 139 263
+                            C179 285 171 317 126 341
+                            C80 367 91 400 127 422
+                            C155 439 151 469 113 498
+                        "
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="24"
+                        stroke-linecap="round"
+                    />
+
+                    <!-- Decorative Map Line -->
+                    <path
+                        d="
+                            M170 12
+                            C125 48 112 75 148 105
+                            C181 133 173 160 133 184
+                            C92 210 92 239 139 263
+                            C179 285 171 317 126 341
+                            C80 367 91 400 127 422
+                            C155 439 151 469 113 498
+                        "
+                        fill="none"
+                        stroke="#c63b2e"
+                        stroke-width="2"
+                        stroke-dasharray="3 9"
+                    />
+
+                </svg>
+
+
+                <!-- North Region Pin -->
+                <button
+                    class="map-pin pin-north active"
+                    data-region="Miền Bắc"
+                    aria-label="Miền Bắc">
+                    +
+                </button>
+
+
+                <!-- Central Region Pin -->
+                <button
+                    class="map-pin pin-central"
+                    data-region="Miền Trung"
+                    aria-label="Miền Trung">
+                    +
+                </button>
+
+
+                <!-- South Region Pin -->
+                <button
+                    class="map-pin pin-south"
+                    data-region="Miền Nam"
+                    aria-label="Miền Nam">
+                    +
+                </button>
+
+            </div>
+
+
+            <!-- =================================
+                 REGION DETAILS
+            ================================== -->
+            <div class="atlas-detail">
+
+                <span class="eyebrow">
+                    CHỌN MỘT VÙNG ĐẤT
+                </span>
+
+
+                <!-- Selected Region Title -->
+                <h2 id="regionTitle">
+                    MIỀN BẮC.
+                </h2>
+
+
+                <!-- Selected Region Description -->
+                <p
+                    class="atlas-note"
+                    id="regionDescription">
+
+                    Nơi những lớp trầm tích lịch sử, làng nghề
+                    và nhịp sống đô thị cùng tồn tại.
+
+                </p>
+
+
+                <!-- REGION SELECTION -->
+                <div class="region-list">
+
+                    <button
+                        class="active"
+                        data-region="Miền Bắc">
+
+                        MIỀN BẮC
+                        <span>↗</span>
+
+                    </button>
+
+
+                    <button data-region="Miền Trung">
+
+                        MIỀN TRUNG
+                        <span>↗</span>
+
+                    </button>
+
+
+                    <button data-region="Miền Nam">
+
+                        MIỀN NAM
+                        <span>↗</span>
+
+                    </button>
+
+                </div>
+
+
+                <!-- EXPLORE BUTTON -->
+                <a
+                    class="btn"
+                    id="regionExplore"
+                    href="explore.html">
+
+                    KHÁM PHÁ CÂU CHUYỆN ↗
+
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================================
+         FOOTER
+    ========================================== -->
+    <footer class="site-footer">
+
+        <div class="footer-top">
+
+            <a class="footer-brand" href="../index.html">
+                NẾP<span>.</span>
+            </a>
+
+            <p>
+                VĂN HÓA KHÔNG ĐỨNG YÊN.<br>
+                VÀ CHÚNG TA CŨNG VẬY.
+            </p>
+
+            <a class="btn" href="../index.html">
+                VỀ ĐẦU TRANG ↑
+            </a>
+
+        </div>
+
+
+        <!-- FOOTER INFORMATION -->
+        <div class="footer-bottom">
+
+            <span>
+                © 2026 NẾP CULTURE ARCHIVE
+            </span>
+
+            <span>
+                MADE WITH CURIOSITY IN VIỆT NAM
+            </span>
+
+            <span>
+                INDEPENDENT DIGITAL PROJECT
+            </span>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =========================================
+         TOAST NOTIFICATION
+    ========================================== -->
+    <div class="toast" id="toast"></div>
+
+
+    <!-- =========================================
+         JAVASCRIPT
+    ========================================== -->
+    <script src="../js/shared.js"></script>
+    <script src="../data/stories.js"></script>
+    <script src="../js/pages/atlas.js"></script>
+
+</body>
+</html>

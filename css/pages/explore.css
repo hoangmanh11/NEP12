@@ -1,0 +1,159 @@
+/* =========================================================
+   1. EXPLORE LAYOUT - BỐ CỤC TỔNG THỂ
+   ========================================================= */
+
+.explore-layout {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+
+    gap: 45px;
+    padding-top: 40px;
+}
+
+
+/* =========================================================
+   2. FILTER RAIL - THANH BỘ LỌC
+   ========================================================= */
+
+.filter-rail {
+    border-right: 1px solid var(--line);
+    padding-right: 25px;
+}
+
+/* Tiêu đề nhóm bộ lọc */
+
+.filter-rail h3 {
+    font: 10px var(--mono);
+    margin: 0 0 15px;
+}
+
+/* Từng nhóm bộ lọc */
+
+.filter-group {
+    margin-bottom: 32px;
+}
+
+/* Các nút lựa chọn */
+
+.filter-group button {
+    display: block;
+
+    border: 0;
+    background: none;
+
+    color: var(--muted);
+
+    padding: 8px 0;
+
+    text-align: left;
+    width: 100%;
+
+    font-size: 12px;
+}
+
+/* Nút lọc đang được chọn */
+
+.filter-group button.active {
+    color: var(--red);
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   3. EXPLORE GRID - LƯỚI HIỂN THỊ NỘI DUNG
+   ========================================================= */
+
+.explore-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 35px 22px;
+}
+
+/* Tạo khoảng cách so le cho thẻ thứ ba */
+
+.explore-grid .card:nth-child(3n) {
+    margin-top: 55px;
+}
+
+/* Tỷ lệ khung hình ảnh */
+
+.explore-grid .card-image {
+    aspect-ratio: 1 / 1;
+}
+
+
+/* =========================================================
+   4. EXPLORE TOOLS - CÔNG CỤ KHÁM PHÁ
+   ========================================================= */
+
+.explore-tools {
+    display: flex;
+    gap: 10px;
+}
+
+
+/* =========================================================
+   5. RESULTS COUNT - SỐ LƯỢNG KẾT QUẢ
+   ========================================================= */
+
+.results-count {
+    font: 9px var(--mono);
+    color: var(--muted);
+
+    margin-bottom: 20px;
+}
+
+
+/* =========================================================
+   6. RESPONSIVE - MÀN HÌNH NHỎ
+   ========================================================= */
+
+@media (max-width: 700px) {
+
+    /* Chuyển bố cục thành một cột */
+
+    .explore-layout {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    /* Chuyển thanh bộ lọc thành thanh ngang */
+
+    .filter-rail {
+        border: 0;
+        border-bottom: 1px solid var(--line);
+
+        padding: 0 0 15px;
+
+        display: flex;
+        gap: 20px;
+
+        overflow: auto;
+    }
+
+    /* Điều chỉnh kích thước nhóm bộ lọc */
+
+    .filter-group {
+        min-width: 120px;
+        margin: 0;
+    }
+
+    /* Giữ nội dung nút trên một dòng */
+
+    .filter-group button {
+        white-space: nowrap;
+    }
+
+    /* Thu gọn khoảng cách giữa các thẻ */
+
+    .explore-grid {
+        gap: 22px 13px;
+    }
+
+    /* Bỏ hiệu ứng so le trên điện thoại */
+
+    .explore-grid .card:nth-child(3n) {
+        margin-top: 0;
+    }
+}

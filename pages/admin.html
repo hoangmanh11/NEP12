@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="NẾP — The Living Culture Archive.">
+    <meta name="theme-color" content="#f1eee6">
+
+    <title>Quản trị | NẾP</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/shared.css">
+    <link rel="stylesheet" href="../css/pages/admin.css">
+</head>
+
+<body data-page="admin">
+
+    <!-- =========================================
+         HEADER
+    ========================================== -->
+    <header class="site-header">
+
+        <a class="brand" href="../index.html">
+            NẾP<span>.</span>
+        </a>
+
+        <span class="header-note">
+            THE LIVING CULTURE ARCHIVE / VIỆT NAM
+        </span>
+
+        <div class="header-right">
+
+            <!-- Theme Toggle -->
+            <button
+                class="icon-btn"
+                id="themeToggle"
+                aria-label="Đổi giao diện">
+                ◐
+            </button>
+
+            <!-- Menu Toggle -->
+            <button
+                class="menu-toggle"
+                aria-expanded="false">
+                MENU 
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- =========================================
+         FLOATING NAVIGATION
+    ========================================== -->
+    <nav class="floating-menu" aria-label="Điều hướng">
+
+        <a href="../index.html">
+            <span>00</span> Trang chủ <b>↗</b>
+        </a>
+
+        <a href="explore.html">
+            <span>01</span> Khám phá <b>↗</b>
+        </a>
+
+        <a href="stories.html">
+            <span>02</span> Câu chuyện <b>↗</b>
+        </a>
+
+        <a href="collections.html">
+            <span>03</span> Bộ sưu tập <b>↗</b>
+        </a>
+
+        <a href="atlas.html">
+            <span>04</span> Bản đồ văn hóa <b>↗</b>
+        </a>
+
+        <a href="contribute.html">
+            <span>05</span> Đóng góp <b>↗</b>
+        </a>
+
+        <a href="account.html">
+            <span>06</span> Tài khoản <b>↗</b>
+        </a>
+
+    </nav>
+
+    <div class="menu-backdrop"></div>
+
+
+    <!-- =========================================
+         MAIN CONTENT - ADMIN DASHBOARD
+    ========================================== -->
+    <main class="admin-shell">
+
+
+        <!-- =====================================
+             ADMIN SIDEBAR
+        ====================================== -->
+        <aside class="admin-sidebar">
+
+            <h2>
+                NẾP. / ADMIN
+            </h2>
+
+            <p>
+                CONTENT CONTROL CENTER
+            </p>
+
+
+            <!-- ADMIN NAVIGATION -->
+            <nav class="admin-nav">
+
+                <button
+                    class="active"
+                    data-admin-tab="overview">
+                    Tổng quan
+                </button>
+
+                <button data-admin-tab="submissions">
+                    Bài đóng góp
+                </button>
+
+                <button data-admin-tab="subscribers">
+                    Đăng ký nhận tin
+                </button>
+
+                <button data-admin-tab="users">
+                    Người dùng
+                </button>
+
+            </nav>
+
+        </aside>
+
+
+        <!-- =====================================
+             ADMIN MAIN CONTENT
+        ====================================== -->
+        <section class="admin-main">
+
+
+            <!-- ADMIN PAGE HEADER -->
+            <div class="admin-head">
+
+                <div>
+
+                    <span class="eyebrow">
+                        CONTROL / 2026
+                    </span>
+
+                    <h1 id="adminTitle">
+                        TỔNG QUAN.
+                    </h1>
+
+                </div>
+
+                <a
+                    class="btn"
+                    href="../index.html">
+                    VỀ WEBSITE ↗
+                </a>
+
+            </div>
+
+
+            <!-- =================================
+                 STATISTICS
+            ================================== -->
+            <div class="stats-grid">
+
+
+                <!-- PENDING SUBMISSIONS -->
+                <div class="stat-card">
+
+                    <strong id="statSubmissions">
+                        00
+                    </strong>
+
+                    <span>
+                        BÀI CHỜ DUYỆT
+                    </span>
+
+                </div>
+
+
+                <!-- SUBSCRIBERS -->
+                <div class="stat-card">
+
+                    <strong id="statSubscribers">
+                        00
+                    </strong>
+
+                    <span>
+                        EMAIL ĐĂNG KÝ
+                    </span>
+
+                </div>
+
+
+                <!-- DEMO USERS -->
+                <div class="stat-card">
+
+                    <strong id="statUsers">
+                        00
+                    </strong>
+
+                    <span>
+                        TÀI KHOẢN
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <!-- =================================
+                 DYNAMIC ADMIN CONTENT
+            ================================== -->
+            <div id="adminContent"></div>
+
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================================
+         JAVASCRIPT
+    ========================================== -->
+    <script src="../js/shared.js"></script>
+    <script src="../data/stories.js"></script>
+    <script src="../js/pages/admin.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="NẾP — The Living Culture Archive.">
+    <meta name="theme-color" content="#f1eee6">
+
+    <title>Khám phá | NẾP</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/shared.css">
+    <link rel="stylesheet" href="../css/pages/explore.css">
+</head>
+
+<body data-page="explore">
+
+    <!-- =========================================
+         HEADER
+    ========================================== -->
+    <header class="site-header">
+
+        <a class="brand" href="../index.html">
+            NẾP<span>.</span>
+        </a>
+
+        <span class="header-note">
+            THE LIVING CULTURE ARCHIVE / VIỆT NAM
+        </span>
+
+        <div class="header-right">
+
+            <!-- Theme Toggle -->
+            <button
+                class="icon-btn"
+                id="themeToggle"
+                aria-label="Đổi giao diện">
+                ◐
+            </button>
+
+            <!-- Menu Toggle -->
+            <button
+                class="menu-toggle"
+                aria-expanded="false">
+                MENU 
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- =========================================
+         FLOATING NAVIGATION
+    ========================================== -->
+    <nav class="floating-menu" aria-label="Điều hướng">
+
+        <a href="../index.html">
+            <span>00</span> Trang chủ <b>↗</b>
+        </a>
+
+        <a href="explore.html">
+            <span>01</span> Khám phá <b>↗</b>
+        </a>
+
+        <a href="stories.html">
+            <span>02</span> Câu chuyện <b>↗</b>
+        </a>
+
+        <a href="collections.html">
+            <span>03</span> Bộ sưu tập <b>↗</b>
+        </a>
+
+        <a href="atlas.html">
+            <span>04</span> Bản đồ văn hóa <b>↗</b>
+        </a>
+
+        <a href="contribute.html">
+            <span>05</span> Đóng góp <b>↗</b>
+        </a>
+
+        <a href="account.html">
+            <span>06</span> Tài khoản <b>↗</b>
+        </a>
+
+    </nav>
+
+    <div class="menu-backdrop"></div>
+
+
+    <!-- =========================================
+         MAIN CONTENT
+    ========================================== -->
+    <main class="container">
+
+
+        <!-- =====================================
+             PAGE INTRODUCTION
+        ====================================== -->
+        <section class="page-intro">
+
+            <span class="eyebrow">
+                01 / EXPLORE THE ARCHIVE
+            </span>
+
+            <h1 class="display">
+                MỞ RỘNG<br>
+                <em>GÓC NHÌN.</em>
+            </h1>
+
+            <p class="lead">
+                Một kho lưu trữ không có điểm kết thúc.
+                Tìm kiếm những câu chuyện, con người và lát cắt
+                văn hóa đang tạo nên Việt Nam hôm nay.
+            </p>
+
+        </section>
+
+
+        <!-- =====================================
+             EXPLORE LAYOUT
+        ====================================== -->
+        <section class="explore-layout">
+
+
+            <!-- =================================
+                 LEFT: FILTER SIDEBAR
+            ================================== -->
+            <aside class="filter-rail">
+
+
+                <!-- FILTER BY ERA -->
+                <div class="filter-group">
+
+                    <h3>
+                        THỜI ĐẠI
+                    </h3>
+
+                    <button
+                        class="active"
+                        data-era="all">
+                        Tất cả
+                    </button>
+
+                    <button data-era="traditional">
+                        Truyền thống
+                    </button>
+
+                    <button data-era="modern">
+                        Đương đại
+                    </button>
+
+                </div>
+
+
+                <!-- FILTER BY CATEGORY -->
+                <div class="filter-group">
+
+                    <h3>
+                        CHỦ ĐỀ
+                    </h3>
+
+                    <button
+                        data-category="all"
+                        class="active">
+                        Tất cả chủ đề
+                    </button>
+
+                    <button data-category="Ẩm thực">
+                        Ẩm thực
+                    </button>
+
+                    <button data-category="Kiến trúc">
+                        Kiến trúc
+                    </button>
+
+                    <button data-category="Thủ công">
+                        Thủ công
+                    </button>
+
+                    <button data-category="Sáng tạo">
+                        Sáng tạo
+                    </button>
+
+                    <button data-category="Âm nhạc">
+                        Âm nhạc
+                    </button>
+
+                </div>
+
+
+                <!-- FILTER BY REGION -->
+                <div class="filter-group">
+
+                    <h3>
+                        KHU VỰC
+                    </h3>
+
+                    <button
+                        data-region="all"
+                        class="active">
+                        Toàn quốc
+                    </button>
+
+                    <button data-region="Miền Bắc">
+                        Miền Bắc
+                    </button>
+
+                    <button data-region="Miền Trung">
+                        Miền Trung
+                    </button>
+
+                    <button data-region="Miền Nam">
+                        Miền Nam
+                    </button>
+
+                </div>
+
+            </aside>
+
+
+            <!-- =================================
+                 RIGHT: STORIES CONTENT
+            ================================== -->
+            <div>
+
+
+                <!-- SEARCH AND SORT TOOLBAR -->
+                <div class="toolbar">
+
+                    <!-- Search Stories -->
+                    <input
+                        id="exploreSearch"
+                        class="field search-field"
+                        type="search"
+                        placeholder="Tìm câu chuyện, chủ đề...">
+
+
+                    <!-- Sort Stories -->
+                    <select
+                        id="sortStories"
+                        class="field">
+
+                        <option value="default">
+                            Mới nhất
+                        </option>
+
+                        <option value="az">
+                            Tên A–Z
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- RESULTS COUNT -->
+                <p
+                    class="results-count"
+                    id="resultsCount">
+                </p>
+
+
+                <!-- EXPLORE STORIES GRID -->
+                <div
+                    class="explore-grid"
+                    id="exploreGrid">
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================================
+         FOOTER
+    ========================================== -->
+    <footer class="site-footer">
+
+        <div class="footer-top">
+
+            <a class="footer-brand" href="../index.html">
+                NẾP<span>.</span>
+            </a>
+
+            <p>
+                VĂN HÓA KHÔNG ĐỨNG YÊN.<br>
+                VÀ CHÚNG TA CŨNG VẬY.
+            </p>
+
+            <a class="btn" href="../index.html">
+                VỀ ĐẦU TRANG ↑
+            </a>
+
+        </div>
+
+
+        <!-- FOOTER INFORMATION -->
+        <div class="footer-bottom">
+
+            <span>
+                © 2026 NẾP CULTURE ARCHIVE
+            </span>
+
+            <span>
+                MADE WITH CURIOSITY IN VIỆT NAM
+            </span>
+
+            <span>
+                INDEPENDENT DIGITAL PROJECT
+            </span>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =========================================
+         TOAST NOTIFICATION
+    ========================================== -->
+    <div class="toast" id="toast"></div>
+
+
+    <!-- =========================================
+         JAVASCRIPT
+    ========================================== -->
+    <script src="../js/shared.js"></script>
+    <script src="../data/stories.js"></script>
+    <script src="../js/pages/explore.js"></script>
+
+</body>
+</html>

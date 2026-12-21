@@ -1,0 +1,132 @@
+/* =========================================================
+   1. STORIES MASTHEAD - PHẦN GIỚI THIỆU CÂU CHUYỆN
+   ========================================================= */
+
+.stories-masthead {
+    display: grid;
+    grid-template-columns: 1.2fr .8fr;
+
+    align-items: end;
+    gap: 35px;
+}
+
+/* Căn chỉnh phần mô tả */
+
+.stories-masthead .lead {
+    justify-self: end;
+}
+
+
+/* =========================================================
+   2. STORIES LIST - DANH SÁCH CÂU CHUYỆN
+   ========================================================= */
+
+.stories-list {
+    padding-top: 45px;
+}
+
+
+/* =========================================================
+   3. STORY CARD - BỐ CỤC TỪNG CÂU CHUYỆN
+   ========================================================= */
+
+.stories-list .card {
+    display: grid;
+    grid-template-columns: 1.1fr .9fr;
+
+    gap: 25px;
+
+    border-top: 1px solid var(--line);
+    padding: 25px 0;
+}
+
+
+/* =========================================================
+   4. STORY IMAGE - HÌNH ẢNH CÂU CHUYỆN
+   ========================================================= */
+
+.stories-list .card-image {
+    aspect-ratio: 16 / 10;
+}
+
+
+/* =========================================================
+   5. STORY TITLE - TIÊU ĐỀ CÂU CHUYỆN
+   ========================================================= */
+
+.stories-list .card h3 {
+    font-size: clamp(24px, 4vw, 48px);
+}
+
+
+/* =========================================================
+   6. STORY DESCRIPTION - MÔ TẢ CÂU CHUYỆN
+   ========================================================= */
+
+.stories-list .card p {
+    max-width: 420px;
+}
+
+
+/* =========================================================
+   7. ALTERNATING LAYOUT - BỐ CỤC XEN KẼ
+   ========================================================= */
+
+/* Đảo tỷ lệ hai cột cho các thẻ chẵn */
+
+.stories-list .card:nth-child(even) {
+    grid-template-columns: .9fr 1.1fr;
+}
+
+/* Đưa hình ảnh sang bên phải */
+
+.stories-list .card:nth-child(even) .card-image {
+    order: 2;
+}
+
+/* Đưa nội dung sang bên trái */
+
+.stories-list .card:nth-child(even) .story-text {
+    order: 1;
+}
+
+
+/* =========================================================
+   8. RESPONSIVE - MÀN HÌNH ĐIỆN THOẠI
+   ========================================================= */
+
+@media (max-width: 650px) {
+
+    /* Chuyển phần giới thiệu thành một cột */
+
+    .stories-masthead {
+        grid-template-columns: 1fr;
+    }
+
+    /* Căn mô tả về bên trái */
+
+    .stories-masthead .lead {
+        justify-self: start;
+    }
+
+    /* Chuyển tất cả thẻ câu chuyện thành một cột */
+
+    .stories-list .card,
+    .stories-list .card:nth-child(even) {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    /* Khôi phục thứ tự hiển thị mặc định */
+
+    .stories-list .card:nth-child(even) .card-image,
+    .stories-list .card:nth-child(even) .story-text {
+        order: initial;
+    }
+
+    /* Điều chỉnh tỷ lệ ảnh trên điện thoại */
+
+    .stories-list .card-image {
+        aspect-ratio: 16 / 11;
+    }
+}

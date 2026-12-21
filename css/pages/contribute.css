@@ -1,0 +1,100 @@
+/* =========================================================
+   1. CONTRIBUTE LAYOUT - BỐ CỤC TỔNG THỂ
+   ========================================================= */
+
+.contribute-layout {
+    display: grid;
+    grid-template-columns: .8fr 1.2fr;
+
+    gap: 8%;
+    padding-top: 55px;
+}
+
+
+/* =========================================================
+   2. CONTRIBUTE ASIDE - KHU VỰC GIỚI THIỆU
+   ========================================================= */
+
+.contribute-aside {
+    position: sticky;
+    top: 115px;
+
+    align-self: start;
+}
+
+/* Tiêu đề giới thiệu */
+
+.contribute-aside h2 {
+    font-size: clamp(45px, 7vw, 90px);
+    line-height: .9;
+    letter-spacing: -.09em;
+}
+
+/* Đoạn mô tả */
+
+.contribute-aside p {
+    color: var(--muted);
+
+    font-size: 13px;
+    line-height: 1.9;
+
+    max-width: 300px;
+}
+
+
+/* =========================================================
+   3. FORM PANEL - KHUNG BIỂU MẪU ĐÓNG GÓP
+   ========================================================= */
+
+.form-panel {
+    background: var(--paper2);
+
+    padding: clamp(22px, 4vw, 48px);
+}
+
+/* Tiêu đề biểu mẫu */
+
+.form-panel h2 {
+    font-size: 32px;
+    letter-spacing: -.06em;
+
+    margin-top: 0;
+}
+
+
+/* =========================================================
+   4. FORM HINT - HƯỚNG DẪN NHẬP LIỆU
+   ========================================================= */
+
+.form-hint {
+    font-size: 10px;
+    color: var(--muted);
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   5. RESPONSIVE - MÀN HÌNH NHỎ
+   ========================================================= */
+
+@media (max-width: 750px) {
+
+    /* Chuyển bố cục thành một cột */
+
+    .contribute-layout {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    /* Bỏ hiệu ứng sticky trên thiết bị nhỏ */
+
+    .contribute-aside {
+        position: static;
+    }
+
+    /* Điều chỉnh kích thước tiêu đề */
+
+    .contribute-aside h2 {
+        font-size: 58px;
+    }
+}

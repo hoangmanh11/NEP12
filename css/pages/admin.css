@@ -1,0 +1,276 @@
+/* =========================================================
+   1. ADMIN SHELL - BỐ CỤC TỔNG THỂ
+   ========================================================= */
+
+.admin-shell {
+    display: grid;
+    grid-template-columns: 230px 1fr;
+
+    min-height: calc(100vh - 78px);
+}
+
+
+/* =========================================================
+   2. ADMIN SIDEBAR - THANH BÊN QUẢN TRỊ
+   ========================================================= */
+
+.admin-sidebar {
+    background: var(--ink);
+    color: var(--paper);
+
+    padding: 30px 22px;
+}
+
+/* Tiêu đề khu vực quản trị */
+
+.admin-sidebar h2 {
+    font-size: 24px;
+    letter-spacing: -.06em;
+}
+
+/* Mô tả bên dưới tiêu đề */
+
+.admin-sidebar p {
+    font: 9px var(--mono);
+    color: #aaa;
+}
+
+
+/* =========================================================
+   3. ADMIN NAV - ĐIỀU HƯỚNG QUẢN TRỊ
+   ========================================================= */
+
+.admin-nav {
+    margin-top: 40px;
+}
+
+/* Các nút điều hướng */
+
+.admin-nav button {
+    display: block;
+    width: 100%;
+
+    text-align: left;
+
+    padding: 14px 10px;
+
+    border: 0;
+    border-bottom: 1px solid #ffffff20;
+
+    background: none;
+    color: #aaa;
+
+    font-size: 12px;
+}
+
+/* Nút đang chọn hoặc khi di chuột */
+
+.admin-nav button.active,
+.admin-nav button:hover {
+    color: white;
+    background: #ffffff12;
+}
+
+
+/* =========================================================
+   4. ADMIN MAIN - KHU VỰC NỘI DUNG CHÍNH
+   ========================================================= */
+
+.admin-main {
+    padding: 40px clamp(20px, 4vw, 55px);
+    min-width: 0;
+}
+
+
+/* =========================================================
+   5. ADMIN HEAD - TIÊU ĐỀ TRANG QUẢN TRỊ
+   ========================================================= */
+
+.admin-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 15px;
+}
+
+/* Tiêu đề chính */
+
+.admin-head h1 {
+    font-size: clamp(35px, 5vw, 65px);
+    letter-spacing: -.08em;
+    margin: 0;
+}
+
+
+/* =========================================================
+   6. STATS GRID - LƯỚI THỐNG KÊ
+   ========================================================= */
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 15px;
+    margin: 30px 0;
+}
+
+/* Thẻ thống kê */
+
+.stat-card {
+    background: var(--paper2);
+    padding: 20px;
+}
+
+/* Số liệu thống kê */
+
+.stat-card strong {
+    display: block;
+
+    font-size: 40px;
+    letter-spacing: -.08em;
+}
+
+/* Nhãn mô tả số liệu */
+
+.stat-card span {
+    font: 9px var(--mono);
+    color: var(--muted);
+}
+
+
+/* =========================================================
+   7. ADMIN TABLE - BẢNG DỮ LIỆU QUẢN TRỊ
+   ========================================================= */
+
+/* Khung chứa bảng */
+
+.admin-table-wrap {
+    overflow: auto;
+}
+
+/* Bảng dữ liệu */
+
+.admin-table {
+    width: 100%;
+
+    border-collapse: collapse;
+    min-width: 600px;
+
+    font-size: 12px;
+}
+
+/* Ô tiêu đề và ô dữ liệu */
+
+.admin-table th,
+.admin-table td {
+    text-align: left;
+
+    padding: 15px 12px;
+
+    border-bottom: 1px solid var(--line);
+}
+
+/* Tiêu đề cột */
+
+.admin-table th {
+    font: 9px var(--mono);
+    color: var(--muted);
+}
+
+
+/* =========================================================
+   8. STATUS - TRẠNG THÁI DỮ LIỆU
+   ========================================================= */
+
+.status {
+    font: 9px var(--mono);
+    color: var(--red);
+}
+
+
+/* =========================================================
+   9. ADMIN ACTIONS - CÁC THAO TÁC QUẢN TRỊ
+   ========================================================= */
+
+/* Khung chứa các nút thao tác */
+
+.admin-actions {
+    display: flex;
+    gap: 7px;
+}
+
+/* Nút thao tác */
+
+.admin-actions button {
+    border: 1px solid var(--line);
+    background: none;
+
+    padding: 6px 9px;
+
+    font-size: 10px;
+}
+
+/* Hiệu ứng khi di chuột */
+
+.admin-actions button:hover {
+    background: var(--ink);
+    color: var(--paper);
+}
+
+
+/* =========================================================
+   10. RESPONSIVE - MÀN HÌNH NHỎ
+   ========================================================= */
+
+@media (max-width: 750px) {
+
+    /* Chuyển bố cục thành một cột */
+
+    .admin-shell {
+        grid-template-columns: 1fr;
+    }
+
+    /* Thu gọn thanh bên */
+
+    .admin-sidebar {
+        padding: 15px 20px;
+    }
+
+    .admin-sidebar h2 {
+        margin: 0;
+    }
+
+    /* Chuyển menu dọc thành menu ngang */
+
+    .admin-nav {
+        display: flex;
+        overflow: auto;
+
+        margin-top: 12px;
+    }
+
+    .admin-nav button {
+        white-space: nowrap;
+        width: auto;
+        border: 0;
+    }
+
+    /* Điều chỉnh vùng nội dung */
+
+    .admin-main {
+        padding: 30px 20px;
+    }
+
+    /* Thu gọn lưới thống kê */
+
+    .stats-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    /* Thẻ thống kê cuối chiếm toàn bộ chiều rộng */
+
+    .stats-grid .stat-card:last-child {
+        grid-column: 1 / -1;
+    }
+}

@@ -1,0 +1,181 @@
+/* =========================================================
+   1. ARTICLE HEAD - PHẦN TIÊU ĐỀ BÀI VIẾT
+   ========================================================= */
+
+.article-head {
+    padding: 70px 0 35px;
+    max-width: 1000px;
+}
+
+/* Tiêu đề chính */
+
+.article-head h1 {
+    font-size: clamp(48px, 9vw, 120px);
+    line-height: .88;
+    letter-spacing: -.09em;
+
+    margin: 22px 0;
+}
+
+
+/* =========================================================
+   2. ARTICLE META - THÔNG TIN BÀI VIẾT
+   ========================================================= */
+
+.article-meta {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+
+    color: var(--muted);
+    font: 9px var(--mono);
+}
+
+
+/* =========================================================
+   3. ARTICLE COVER - ẢNH BÌA BÀI VIẾT
+   ========================================================= */
+
+.article-cover {
+    height: min(65vw, 620px);
+    min-height: 280px;
+
+    margin: 20px 0 65px;
+}
+
+/* Hình ảnh bên trong khung */
+
+.article-cover img {
+    width: 100%;
+    height: 100%;
+}
+
+
+/* =========================================================
+   4. ARTICLE LAYOUT - BỐ CỤC NỘI DUNG BÀI VIẾT
+   ========================================================= */
+
+.article-layout {
+    display: grid;
+
+    grid-template-columns: 180px minmax(0, 700px) 1fr;
+
+    gap: 40px;
+}
+
+
+/* =========================================================
+   5. ARTICLE SHARE - KHU VỰC CHIA SẺ
+   ========================================================= */
+
+.article-share {
+    font: 9px var(--mono);
+    color: var(--muted);
+}
+
+
+/* =========================================================
+   6. ARTICLE BODY - NỘI DUNG CHÍNH
+   ========================================================= */
+
+.article-body {
+    font-size: 15px;
+    line-height: 2.1;
+}
+
+/* Đoạn văn */
+
+.article-body p {
+    margin: 0 0 25px;
+}
+
+/* Tiêu đề phụ */
+
+.article-body h2 {
+    font-size: 35px;
+    line-height: 1;
+    letter-spacing: -.06em;
+
+    margin: 55px 0 20px;
+}
+
+/* Trích dẫn nổi bật */
+
+.article-body blockquote {
+    font: italic 28px/1.4 var(--serif);
+
+    color: var(--red);
+
+    border-left: 3px solid var(--red);
+    padding-left: 25px;
+
+    margin: 45px 0;
+}
+
+
+/* =========================================================
+   7. ARTICLE ACTIONS - CÁC NÚT THAO TÁC
+   ========================================================= */
+
+.article-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+
+    margin: 35px 0;
+}
+
+
+/* =========================================================
+   8. COMMENTS - KHU VỰC BÌNH LUẬN
+   ========================================================= */
+
+.comments {
+    max-width: 700px;
+
+    margin: 70px auto 0;
+
+    border-top: 1px solid var(--line);
+    padding-top: 35px;
+}
+
+/* Một bình luận */
+
+.comment {
+    padding: 15px 0;
+
+    border-bottom: 1px solid var(--line);
+}
+
+
+/* =========================================================
+   9. RESPONSIVE - MÀN HÌNH NHỎ
+   ========================================================= */
+
+@media (max-width: 750px) {
+
+    /* Chuyển nội dung bài viết thành một cột */
+
+    .article-layout {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    /* Điều chỉnh vị trí khu vực chia sẻ */
+
+    .article-share {
+        order: 2;
+    }
+
+    /* Thu nhỏ chữ nội dung */
+
+    .article-body {
+        font-size: 14px;
+    }
+
+    /* Thu gọn khoảng cách ảnh bìa */
+
+    .article-cover {
+        margin-bottom: 35px;
+    }
+}

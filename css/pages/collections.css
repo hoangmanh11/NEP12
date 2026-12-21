@@ -1,0 +1,75 @@
+/* =========================================================
+   1. COLLECTION TOP - PHẦN ĐẦU TRANG BỘ SƯU TẬP
+   ========================================================= */
+
+.collection-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+
+    gap: 25px;
+}
+
+
+/* =========================================================
+   2. COLLECTION COUNT - SỐ LƯỢNG BỘ SƯU TẬP
+   ========================================================= */
+
+.collection-count {
+    font-size: clamp(65px, 12vw, 150px);
+    font-weight: 900;
+    letter-spacing: -.1em;
+
+    color: var(--red);
+}
+
+
+/* =========================================================
+   3. COLLECTION GRID - LƯỚI HIỂN THỊ BỘ SƯU TẬP
+   ========================================================= */
+
+.collection-grid {
+    padding-top: 40px;
+}
+
+/* Tỷ lệ khung hình của ảnh trong thẻ */
+
+.collection-grid .card-image {
+    aspect-ratio: 4 / 5;
+}
+
+
+/* =========================================================
+   4. COLLECTION EMPTY - TRẠNG THÁI CHƯA CÓ BỘ SƯU TẬP
+   ========================================================= */
+
+.collection-empty {
+    padding: 90px 20px;
+
+    text-align: center;
+
+    background: var(--paper2);
+    margin-top: 35px;
+}
+
+/* Tiêu đề khi danh sách trống */
+
+.collection-empty h2 {
+    font-size: clamp(30px, 5vw, 60px);
+    letter-spacing: -.07em;
+}
+
+
+/* =========================================================
+   5. RESPONSIVE - MÀN HÌNH ĐIỆN THOẠI
+   ========================================================= */
+
+@media (max-width: 600px) {
+
+    /* Chuyển phần đầu trang thành bố cục dọc */
+
+    .collection-top {
+        align-items: start;
+        flex-direction: column;
+    }
+}
